@@ -1,16 +1,16 @@
 {
-  "iri": "8467e794-f599-45bd-8492-698d2b1a53c0",
+  "iri": "c7747a9d-c831-4d62-97ec-2a7d380b7e86",
   "projectIri": "8467e794-f599-45bd-8492-698d2b1a53c0",
   "types": [
     "http://dataspecer.com/resources/local/visual-model"
   ],
   "userMetadata": {},
   "metadata": {
-    "creationDate": "2025-11-04T12:55:15.878Z",
-    "modificationDate": "2025-11-04T13:06:47.032Z"
+    "creationDate": "2025-11-04T13:18:12.571Z",
+    "modificationDate": "2025-11-04T13:18:12.693Z"
   },
   "_version": 1,
   "_exportVersion": 2,
-  "_exportedAt": "2025-11-04T13:06:49.601Z",
+  "_exportedAt": "2025-11-04T13:26:52.189Z",
   "_exportedBy": "http://localhost:3100"
 }
